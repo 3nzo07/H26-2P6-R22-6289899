@@ -21,31 +21,36 @@ namespace HeritageClassique
 
         private void BtnAfficherInfosPersonne_Click(object sender, EventArgs e)
         {
-            //Personne unePersonne = new Personne("Jean Lapointe", new DateTime(1950, 3, 6));
+            Personne unePersonne = new Personne("Jean Lapointe", new DateTime(1950, 3, 6));
 
-            //string premièreLigne = "Nom : " + unePersonne.Nom + "\n";
-            //string deuxièmeLigne = "Date de naissance : " + unePersonne.DateDeNaissance.ToString("le d MMMM yyyy");
-            //MessageBox.Show(premièreLigne + deuxièmeLigne);
+            string premièreLigne = "Nom : " + unePersonne.Nom + "\n";
+            string deuxièmeLigne = "Date de naissance : " + unePersonne.DateNaissance.ToString("le d MMMM yyyy");
+            MessageBox.Show(premièreLigne + deuxièmeLigne);
         }
 
         private void BtnAfficherInfosEtudiant_Click(object sender, EventArgs e)
         {
-            //Etudiant objEtudiant = new Etudiant("Louise Tremblay", new DateTime(1997, 7, 22),15464332);
+            Etudiant objEtudiant = new Etudiant("Louise Tremblay", new DateTime(1997, 7, 22),15464332);
 
-            //string premièreLigne = "Nom : " + objEtudiant.Nom + "\n";
-            //string deuxièmeLigne = "Date de naissance : " + objEtudiant.DateDeNaissance.ToString("le d MMMM yyyy") + "\n";
-            //string troisièmeLigne = "Matricule : " + objEtudiant.Matricule;
-            //MessageBox.Show(premièreLigne + deuxièmeLigne + troisièmeLigne);
+            string premièreLigne = "Nom : " + objEtudiant.Nom + "\n";
+            string deuxièmeLigne = "Date de naissance : " + objEtudiant.DateNaissance.ToString("le d MMMM yyyy") + "\n";
+            string troisièmeLigne = "Matricule : " + objEtudiant.Matricule;
+            MessageBox.Show(premièreLigne + deuxièmeLigne + troisièmeLigne);
         }
 
         private void BtnAfficherInfosEmployé_Click(object sender, EventArgs e)
         {
-            //Employe objEmployé = new Employe("Germain Houde", new DateTime(1976, 1, 17), 55400);
+            Employe objEmployé = new Employe("Germain Houde", new DateTime(1976, 1, 17), 55400);
 
-            //string premièreLigne = "Nom : " + objEmployé.Nom + "\n";
-            //string deuxièmeLigne = "Date de naissance : " + objEmployé.DateDeNaissance.ToString("le d MMMM yyyy") + "\n";
-            //string troisièmeLigne = "Salaire : " + objEmployé.Salaire.ToString("C0");
-            //MessageBox.Show(premièreLigne + deuxièmeLigne + troisièmeLigne);
+            string premièreLigne = "Nom : " + objEmployé.Nom + "\n";
+            string deuxièmeLigne = "Date de naissance : " + objEmployé.DateNaissance.ToString("le d MMMM yyyy") + "\n";
+            string troisièmeLigne = "Salaire : " + objEmployé.Salaire.ToString("C0");
+            MessageBox.Show(premièreLigne + deuxièmeLigne + troisièmeLigne);
+        }
+
+        private void FrmPrincipal_Load(object sender, EventArgs e)
+        {
+
         }
     }
 }
